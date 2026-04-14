@@ -1,0 +1,11 @@
+DROP TABLE IF EXISTS USERS; 
+
+CREATE TABLE USERS (
+    user_id INT PRIMARY KEY,
+    full_name VARCHAR(100),
+    phone_number INT 
+);
+
+ALTER TABLE USERS MODIFY COLUMN phone_number VARCHAR(20);
+
+SELECT * FROM USERS;
